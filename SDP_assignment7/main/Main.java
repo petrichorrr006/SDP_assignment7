@@ -19,6 +19,7 @@ public class Main {
         chatRoom.sendMessage("Don't forget our meeting at 3 PM.");
 
         chatRoom.removeObserver(student2);
-        chatRoom.sendMessage("Bob has left the chat.");
+        chatRoom.sendMessage("Student2 has left the chat.");
     }
 }
+
